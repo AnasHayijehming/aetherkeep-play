@@ -1,0 +1,40 @@
+{
+  "model": "gloom-blob",
+  "sheet": "gloom-blob",
+  "sculpt": "skitter",
+  "cells": {
+    "move": {
+      "world": 3.095527719949114,
+      "anchor": [
+        0.4770975547479479,
+        0.2663416356874107
+      ]
+    },
+    "death": {
+      "world": 3.511959165874619,
+      "anchor": [
+        0.5036350880474948,
+        0.2681964987816661
+      ]
+    }
+  },
+  "fitScale": 1,
+  "durations": {
+    "move": 0.56,
+    "death": 1
+  },
+  "width": 2560,
+  "height": 1280,
+  "cell": 160,
+  "columns": 16,
+  "rows": 8,
+  "clips": {
+    "move": 16,
+    "death": 8
+  },
+  "source": "662cfbffdfd6d65e",
+  "bind": [
+    2.498783162160674,
+    3.2983937740520894
+  ]
+}

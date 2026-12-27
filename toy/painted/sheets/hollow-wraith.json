@@ -1,0 +1,40 @@
+{
+  "model": "hollow-wraith",
+  "sheet": "hollow-wraith",
+  "sculpt": "lantern",
+  "cells": {
+    "move": {
+      "world": 3.2180385600588135,
+      "anchor": [
+        0.46569895177000953,
+        0.09667056632246665
+      ]
+    },
+    "death": {
+      "world": 3.619152083634768,
+      "anchor": [
+        0.47974959626408126,
+        0.22454255285822497
+      ]
+    }
+  },
+  "fitScale": 1,
+  "durations": {
+    "move": 1.1,
+    "death": 1
+  },
+  "width": 2560,
+  "height": 1280,
+  "cell": 160,
+  "columns": 16,
+  "rows": 8,
+  "clips": {
+    "move": 16,
+    "death": 8
+  },
+  "source": "662cfbffdfd6d65e",
+  "bind": [
+    2.9422090775631355,
+    3.093091594361245
+  ]
+}
