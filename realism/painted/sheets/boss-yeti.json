@@ -1,0 +1,39 @@
+{
+  "model": "horned-brute",
+  "sheet": "boss-yeti",
+  "sculpt": "bulwark",
+  "cells": {
+    "move": {
+      "world": 3.6816466494999327,
+      "anchor": [
+        0.4999999993568112,
+        0.26167719393653327
+      ]
+    },
+    "death": {
+      "world": 3.8422894869810205,
+      "anchor": [
+        0.5185055422533776,
+        0.3035628350571722
+      ]
+    }
+  },
+  "fitScale": 1,
+  "bind": [
+    2.6800716890423883,
+    3.329786037901149
+  ],
+  "durations": {
+    "move": 1.1,
+    "death": 1
+  },
+  "width": 4096,
+  "height": 2048,
+  "cell": 256,
+  "columns": 16,
+  "rows": 8,
+  "clips": {
+    "move": 16,
+    "death": 8
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "model": "crystal-golem",
+  "sheet": "boss-orc",
+  "sculpt": "colossus",
+  "cells": {
+    "move": {
+      "world": 4.0068451261543405,
+      "anchor": [
+        0.4800246719117964,
+        0.2544734571284584
+      ]
+    },
+    "death": {
+      "world": 4.160543575261621,
+      "anchor": [
+        0.49541282960428074,
+        0.2870556410602096
+      ]
+    }
+  },
+  "fitScale": 1,
+  "bind": [
+    2.7172635488437313,
+    3.0486371523612594
+  ],
+  "durations": {
+    "move": 1.2,
+    "death": 1
+  },
+  "width": 4096,
+  "height": 2048,
+  "cell": 256,
+  "columns": 16,
+  "rows": 8,
+  "clips": {
+    "move": 16,
+    "death": 8
+  }
+}

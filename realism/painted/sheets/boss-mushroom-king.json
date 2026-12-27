@@ -1,0 +1,39 @@
+{
+  "model": "hollow-wraith",
+  "sheet": "boss-mushroom-king",
+  "sculpt": "lantern",
+  "cells": {
+    "move": {
+      "world": 3.7834884597603824,
+      "anchor": [
+        0.4999999995462754,
+        0.1804363269628319
+      ]
+    },
+    "death": {
+      "world": 4.126972967162591,
+      "anchor": [
+        0.5514080719684015,
+        0.26921036981689667
+      ]
+    }
+  },
+  "fitScale": 1,
+  "bind": [
+    3.1922074277112387,
+    3.355910372722071
+  ],
+  "durations": {
+    "move": 1.1,
+    "death": 1
+  },
+  "width": 4096,
+  "height": 2048,
+  "cell": 256,
+  "columns": 16,
+  "rows": 8,
+  "clips": {
+    "move": 16,
+    "death": 8
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "model": "ember-demon",
+  "sheet": "ember-demon",
+  "sculpt": "racer",
+  "cells": {
+    "move": {
+      "world": 3.810497138189303,
+      "anchor": [
+        0.5000000001560717,
+        0.33057542953035
+      ]
+    },
+    "death": {
+      "world": 3.7281986893217733,
+      "anchor": [
+        0.5024040210946357,
+        0.35469293202925134
+      ]
+    }
+  },
+  "fitScale": 1,
+  "bind": [
+    2.7489983671968092,
+    2.7489983671968092
+  ],
+  "durations": {
+    "move": 0.54,
+    "death": 1
+  },
+  "width": 2560,
+  "height": 1280,
+  "cell": 160,
+  "columns": 16,
+  "rows": 8,
+  "clips": {
+    "move": 16,
+    "death": 8
+  }
+}

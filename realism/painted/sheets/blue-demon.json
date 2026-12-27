@@ -1,0 +1,39 @@
+{
+  "model": "bat-gargoyle",
+  "sheet": "blue-demon",
+  "sculpt": "manta-ion",
+  "cells": {
+    "move": {
+      "world": 3.456252142122618,
+      "anchor": [
+        0.5000000003113727,
+        0.2073544438021034
+      ]
+    },
+    "death": {
+      "world": 3.4466647795648013,
+      "anchor": [
+        0.5013124895686718,
+        0.36076746245141134
+      ]
+    }
+  },
+  "fitScale": 1,
+  "bind": [
+    2.78397167597158,
+    4.088958399083258
+  ],
+  "durations": {
+    "move": 0.85,
+    "death": 1
+  },
+  "width": 2560,
+  "height": 1280,
+  "cell": 160,
+  "columns": 16,
+  "rows": 8,
+  "clips": {
+    "move": 16,
+    "death": 8
+  }
+}

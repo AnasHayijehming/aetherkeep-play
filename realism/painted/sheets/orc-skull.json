@@ -1,0 +1,39 @@
+{
+  "model": "crystal-golem",
+  "sheet": "orc-skull",
+  "sculpt": "colossus-violet",
+  "cells": {
+    "move": {
+      "world": 4.045220793395753,
+      "anchor": [
+        0.4929767940789931,
+        0.24397001013136757
+      ]
+    },
+    "death": {
+      "world": 4.226401541799844,
+      "anchor": [
+        0.5219800023022041,
+        0.28538028908770957
+      ]
+    }
+  },
+  "fitScale": 1,
+  "bind": [
+    2.914982940312482,
+    3.2462310017116276
+  ],
+  "durations": {
+    "move": 1.2,
+    "death": 1
+  },
+  "width": 2560,
+  "height": 1280,
+  "cell": 160,
+  "columns": 16,
+  "rows": 8,
+  "clips": {
+    "move": 16,
+    "death": 8
+  }
+}

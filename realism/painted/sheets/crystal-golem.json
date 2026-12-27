@@ -1,0 +1,39 @@
+{
+  "model": "crystal-golem",
+  "sheet": "crystal-golem",
+  "sculpt": "colossus",
+  "cells": {
+    "move": {
+      "world": 4.0068451261543405,
+      "anchor": [
+        0.48004611049532875,
+        0.25448074401624154
+      ]
+    },
+    "death": {
+      "world": 4.160574232563667,
+      "anchor": [
+        0.4953538937029652,
+        0.28706071896866375
+      ]
+    }
+  },
+  "fitScale": 1,
+  "bind": [
+    2.698972353165644,
+    3.0281153230638935
+  ],
+  "durations": {
+    "move": 1.2,
+    "death": 1
+  },
+  "width": 2560,
+  "height": 1280,
+  "cell": 160,
+  "columns": 16,
+  "rows": 8,
+  "clips": {
+    "move": 16,
+    "death": 8
+  }
+}

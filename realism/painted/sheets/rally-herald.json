@@ -1,0 +1,39 @@
+{
+  "model": "rally-herald",
+  "sheet": "rally-herald",
+  "sculpt": "herald",
+  "cells": {
+    "move": {
+      "world": 3.765782127265619,
+      "anchor": [
+        0.5000000002601122,
+        0.2995178713735812
+      ]
+    },
+    "death": {
+      "world": 3.6887535022898357,
+      "anchor": [
+        0.5028171115135401,
+        0.3206976621675305
+      ]
+    }
+  },
+  "fitScale": 1,
+  "bind": [
+    2.8500696067093707,
+    3.3081165077876626
+  ],
+  "durations": {
+    "move": 0.8,
+    "death": 1
+  },
+  "width": 2560,
+  "height": 1280,
+  "cell": 160,
+  "columns": 16,
+  "rows": 8,
+  "clips": {
+    "move": 16,
+    "death": 8
+  }
+}
