@@ -1,0 +1,44 @@
+{
+  "model": "hollow-wraith",
+  "bakedKind": "mushroom-king",
+  "cells": {
+    "move": {
+      "world": 2.5138748055696487,
+      "anchor": [
+        0.5000000592756694,
+        0.19853917596658763
+      ]
+    },
+    "death": {
+      "world": 2.991494514271617,
+      "anchor": [
+        0.5000000093397053,
+        0.23147430325482174
+      ]
+    }
+  },
+  "fitScale": 1,
+  "bind": [
+    1.999999855114993,
+    1.9987561702728271
+  ],
+  "durations": {
+    "move": 1.3333333333333333,
+    "death": 1.0
+  },
+  "width": 4096,
+  "height": 2048,
+  "cell": 256,
+  "columns": 16,
+  "rows": 8,
+  "clips": {
+    "move": 16,
+    "death": 8
+  },
+  "style": "toon",
+  "elevation": 38.73,
+  "saturation": 1.3,
+  "tint": null,
+  "glow": null,
+  "glowStrength": 1.0
+}
