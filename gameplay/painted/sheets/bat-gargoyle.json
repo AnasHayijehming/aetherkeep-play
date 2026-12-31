@@ -1,0 +1,40 @@
+{
+  "model": "bat-gargoyle",
+  "sheet": "bat-gargoyle",
+  "sculpt": "manta",
+  "cells": {
+    "move": {
+      "world": 3.4411113221911083,
+      "anchor": [
+        0.5,
+        0.11907841269683844
+      ]
+    },
+    "death": {
+      "world": 4.014565239837235,
+      "anchor": [
+        0.5,
+        0.28808934542635156
+      ]
+    }
+  },
+  "fitScale": 1,
+  "durations": {
+    "move": 0.7,
+    "death": 1
+  },
+  "width": 2560,
+  "height": 1280,
+  "cell": 160,
+  "columns": 16,
+  "rows": 8,
+  "clips": {
+    "move": 16,
+    "death": 8
+  },
+  "source": "662cfbffdfd6d65e",
+  "bind": [
+    2.9088758455397477,
+    4.316396415962205
+  ]
+}

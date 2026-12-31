@@ -1,0 +1,40 @@
+{
+  "model": "horned-brute",
+  "sheet": "horned-brute",
+  "sculpt": "bulwark",
+  "cells": {
+    "move": {
+      "world": 3.933919143813968,
+      "anchor": [
+        0.5,
+        0.2947885090754411
+      ]
+    },
+    "death": {
+      "world": 5.02663710356259,
+      "anchor": [
+        0.5000000000000001,
+        0.3227876996326093
+      ]
+    }
+  },
+  "fitScale": 1,
+  "durations": {
+    "move": 1,
+    "death": 1
+  },
+  "width": 2560,
+  "height": 1280,
+  "cell": 160,
+  "columns": 16,
+  "rows": 8,
+  "clips": {
+    "move": 16,
+    "death": 8
+  },
+  "source": "662cfbffdfd6d65e",
+  "bind": [
+    2.723634724474308,
+    3.3839098091953526
+  ]
+}
